@@ -65,6 +65,15 @@ td, th {
   border: 1px solid #d5d6d7;
 }
 
+.point {
+  background-color: #242734;
+  margin: 0.4%;
+}
+
+.badge {
+  height: 4%;
+  image-rendering: pixelated;
+}
 
 @media (max-width: 1080px) {
   html {
